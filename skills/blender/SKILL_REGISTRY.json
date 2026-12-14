@@ -1,0 +1,285 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "id": "blender-core",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "core",
+      "path": "skills/blender/core/blender-core",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-scene-setup",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "core",
+      "path": "skills/blender/core/scene-management",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-addon-development",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "core",
+      "path": "skills/blender/core/blender-api",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-hardsurface-modeling",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/hard-surface-modelling",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-environment-kits",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/architectural-modelling",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-workflow-recipes",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/procedural-modelling",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-sculpting",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "sculpting",
+      "path": "skills/blender/sculpting/character-sculpting",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-facial-shapekeys",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "sculpting",
+      "path": "skills/blender/sculpting/facial-sculpting",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-pbr-materials",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "materials",
+      "path": "skills/blender/materials/pbr-materials",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-texturing",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "materials",
+      "path": "skills/blender/materials/texturing",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-texture-baking",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "materials",
+      "path": "skills/blender/materials/procedural-materials",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-retopology-uv",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "materials",
+      "path": "skills/blender/materials/uv-mapping",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-hair-grooming",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "surface-details",
+      "path": "skills/blender/surface-details/fur",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-clothing",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "character",
+      "path": "skills/blender/character/clothing",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-character-rigging",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "character",
+      "path": "skills/blender/character/rigging",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-animation",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "character",
+      "path": "skills/blender/character/animation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-geometry-nodes",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "geometry-nodes",
+      "path": "skills/blender/geometry-nodes/blender-geometry-nodes",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-lighting-lookdev",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/lighting",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-camera-framing",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/camera",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-rendering",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/eevee",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-compositing",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/cycles",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-game-optimization",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "optimisation",
+      "path": "skills/blender/optimisation/polygon-optimisation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-asset-qa",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "quality",
+      "path": "skills/blender/quality/geometry-validation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-interchange-qa",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "quality",
+      "path": "skills/blender/quality/export-validation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-export-pipelines",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "quality",
+      "path": "skills/blender/quality/export-pipelines",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-pipeline-automation",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "core",
+      "path": "skills/blender/core/pipeline-automation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-simulation",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/simulation",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-stylized-npr",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/stylized-npr",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-time-of-day",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/time-of-day",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-weather-fx",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/weather-fx",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-video-editing",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "rendering",
+      "path": "skills/blender/rendering/video-editing",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-gaussian-splats",
+      "source_repo": "EL4CTEO/blender-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/gaussian-splats",
+      "runner_path": "knowledge_sources/blender-skills/skills/blender-core/scripts/run_in_blender.py"
+    },
+    {
+      "id": "blender-staged-scene-construction",
+      "source_repo": "oh-ashen-one/blender-agent-skills",
+      "license": "MIT",
+      "category": "modelling",
+      "path": "skills/blender/modelling/staged-scene-construction",
+      "runner_path": null
+    },
+    {
+      "id": "concept-target-visual-gate",
+      "source_repo": "oh-ashen-one/blender-agent-skills",
+      "license": "MIT",
+      "category": "quality",
+      "path": "skills/blender/quality/visual-comparison",
+      "runner_path": null
+    },
+    {
+      "id": "blender-rig-verification",
+      "source_repo": "oh-ashen-one/blender-agent-skills",
+      "license": "MIT",
+      "category": "quality",
+      "path": "skills/blender/quality/rig-validation",
+      "runner_path": null
+    }
+  ]
+}

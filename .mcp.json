@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blendrelay": {
+      "command": "C:\\Users\\lhari\\OneDrive\\Apps\\Desktop\\Teddy INI\\.venv\\Scripts\\blendrelay-mcp.exe",
+      "args": ["mcp"]
+    }
+  }
+}

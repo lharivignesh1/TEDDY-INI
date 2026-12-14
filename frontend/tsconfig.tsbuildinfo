@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/sidebar.tsx","./src/components/viewport3d.tsx","./src/services/api.ts","./src/stores/useteddystore.ts","./src/types/teddy.ts"],"version":"5.9.3"}

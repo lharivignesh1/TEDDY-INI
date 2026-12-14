@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend / Tauri
+node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+
+# TEDDY Runtime & Projects
+TEDDY_Projects/
+knowledge_sources/
+ai_engine/image_to_3d/TripoSR/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+*.blend
+*.blend1
+*.glb
+logs/
+*.log
+.env
+
+# Training checkpoints & large datasets
+training/checkpoints/
+training/experiments/
+*.safetensors
+*.gguf
+*.bin
+
+# OS
+Thumbs.db
+.DS_Store
